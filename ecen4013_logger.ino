@@ -29,8 +29,11 @@ void setup() {
   bool sdOk  = sdBegin();
   bool rfOk  = radioBegin();
 
-  // Boot report: lines starting with '#' are ignored by the GUI
-  Serial.printf("# GPS:%d IMU:%d SD:%d RADIO:%d\n", gpsOk, imuOk, sdOk, rfOk);
+  // Boot report: stored and printed whenever a PC connects.
+  // Lines starting with '#' are ignored by the GUI.
+  char st[48];
+  snprintf(st, sizeof st, "# GPS:%d IMU:%d SD:%d RADIO:%d", gpsOk, imuOk, sdOk, rfOk);
+  usbSetStatus(st);
 }
 
 void loop() {
