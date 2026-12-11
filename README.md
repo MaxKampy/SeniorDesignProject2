@@ -1,7 +1,6 @@
-================================================================================
+==========================
 GPS & IMU LOCALIZATION & TELEMETRY SYSTEM
-================================================================================
-
+==============================
 A real-time localization and telemetry system built around a Teensy 4.1
 microcontroller, a PA1010D I2C GNSS module, an I2C IMU, and an HC-05
 Bluetooth wireless link feeding a Python Tkinter desktop display.
